@@ -1,0 +1,6 @@
+@use './vars.scss' as vars;
+@forward './extends.scss';
+
+body {
+  font-family: Montserrat, sans-serif;
+}
