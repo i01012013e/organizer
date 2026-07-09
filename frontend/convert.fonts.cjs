@@ -8,10 +8,16 @@ async function convertAllFonts() {
   try {
     const files = await fs.readdir(fontsDir);
     const fontsToConvert = files.filter((file) => /\.(ttf|otf)$/i.test(file));
+    const WOFF2 = files.some((file) => /\.(woff2)$/i.test(file));
+
+    if (WOFF2) {
+      return console.log(
+        `${fontsToConvert.length} fonts with extension .woff2 found src/fonts.`
+      );
+    }
 
     if (fontsToConvert.length === 0) {
       return console.log('Fonts not found');
-      
     }
 
     console.log(`Found fonts: ${fontsToConvert.length}`);
