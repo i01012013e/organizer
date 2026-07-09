@@ -1,12 +1,30 @@
-node_modules/
-public/
+# === FRONTEND STACK ===
+# Ignore frontend dependencies
+frontend/node_modules/
 
-.vscode/
+# Ignore Webpack production build folders
+frontend/dist/
+frontend/build/
+frontend/public/
+
+# Ignore local npm error logs
+frontend/npm-debug.log*
+
+
+# === BACKEND STACK ===
+# Ignore backend dependencies (once installed)
+backend/node_modules/
+
+# Ignore secret files with passwords and database keys (CRITICAL!)
+backend/.env
+backend/.env.local
+
+
+# === GLOBAL / IDE FILES ===
+# Ignore operating system files
 .DS_Store
+Thumbs.db
 
-*.drawio
-
-/.env
-
-assets/
-notes/
+# Ignore code editor settings (optional)
+.vscode/
+.idea/
