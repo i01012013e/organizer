@@ -1,0 +1,145 @@
+{
+  "project_name": "organizer",
+  "version": "1.0.0",
+
+  "database_structure": {
+    "collection_users": [
+      {
+        "_id": "user111",
+        "nickname": "Bird",
+        "firstName": "Alex",
+        "secondName": "Smith",
+        "email": "alexsmith@gmail.com",
+        "createDate": "2026-07-12T11:35:00Z"
+      }
+    ],
+
+    "collection_categories": [
+      {
+        "_id": "category111",
+        "user_id": "user111",
+        "name_category": "Clients"
+      },
+      {
+        "_id": "category222",
+        "user_id": "user111",
+        "name_category": "Orders"
+      }
+    ],
+
+    "collection_catalogs": [
+      {
+        "_id": "catalog111",
+        "category_id": "category111",
+        "user_id": "user111",
+        "name_catalog": "Organizations"
+      },
+      {
+        "_id": "catalog333",
+        "category_id": "category111",
+        "user_id": "user111",
+        "name_catalog": "Entrepreneurs"
+      }
+    ],
+
+    "collection_items": [
+      {
+        "_id": "item111",
+        "catalog_id": "catalog111",
+        "user_id": "user111",
+        "name_item": "LLC Auto Network",
+        "createDate": "2026-07-12T11:35:00Z",
+        "dynamic_fields": [
+          {
+            "title": "email",
+            "value": "example@gmail.com"
+          },
+          {
+            "title": "phone",
+            "value": "+1232343445455"
+          }
+        ]
+      },
+      {
+        "_id": "item444",
+        "catalog_id": "catalog333",
+        "user_id": "user111",
+        "name_item": "Sergey Semechko",
+        "createDate": "2026-07-12T11:35:00Z",
+        "dynamic_fields": [
+          {
+            "title": "email",
+            "value": "example@gmail.com"
+          },
+          {
+            "title": "phone",
+            "value": "+1232343445455"
+          },
+          {
+            "title": "address",
+            "value": "Minsk, Ploshchad Lenina St., bld. 3, of. 324"
+          }
+        ]
+      }
+    ],
+
+    "collection_tasks": [
+      {
+        "_id": "task111",
+        "item_id": "item111",
+        "user_id": "user111",
+        "task_title": "Business Cards",
+        "dynamic_fields": [
+          {
+            "title": "manager",
+            "value": "Svetlana Odeyalo"
+          },
+          {
+            "title": "client",
+            "value": "LLC Auto Network"
+          },
+          {
+            "title": "contact person",
+            "value": "Svetlana Odeyalo"
+          }
+        ],
+        "label": "task description",
+        "description": "Task description details, target scope, objectives, etc.",
+        "createDate": "2026-07-12T11:35:00Z",
+        "timer": {
+          "is_active": true,
+          "last_start": "2026-07-12T17:00:00Z",
+          "total_seconds": 0
+        }
+      },
+      {
+        "_id": "task222",
+        "item_id": "item444",
+        "user_id": "user111",
+        "task_title": "Calendar",
+        "dynamic_fields": [
+          {
+            "title": "manager",
+            "value": "Svetlana Odeyalo"
+          },
+          {
+            "title": "client",
+            "value": "IE Sergey Semechko"
+          },
+          {
+            "title": "contact person",
+            "value": "Svetlana Odeyalo"
+          }
+        ],
+        "label": "task description",
+        "description": "Task description details, target scope, objectives, etc.",
+        "createDate": "2026-07-12T11:35:00Z",
+        "timer": {
+          "is_active": false,
+          "last_start": null,
+          "total_seconds": 4500
+        }
+      }
+    ]
+  }
+}
